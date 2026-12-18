@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">车机桌面</string>
+    <string name="diagnostics_title">开发者自测</string>
+    <string name="command_hint">输入支持的命令</string>
+    <string name="run_command">执行</string>
+    <string name="command_help">支持命令：help、vehicle.status、apps.list、demo.assets、theme.dark、theme.light、theme.system</string>
+    <string name="vehicle_not_connected">尚未配置车辆数据提供方。</string>
+    <string name="no_apps_found">未发现可启动的应用。</string>
+    <string name="system_call_failed">系统查询失败：%1$s</string>
+    <string name="demo_assets_result">本地图标资源检查通过：%1$d 个资源。</string>
+    <string name="unknown_command">未知命令。输入 help 查看支持的命令。</string>
+    <string name="theme_saved">主题已保存：%1$s。重启桌面后生效。</string>
+    <string name="theme_settings_title">桌面主题</string>
+    <string name="theme_settings_description">选择桌面使用的配色主题。</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_reopen_hint">重新打开桌面后应用所选主题。</string>
+</resources>

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Car Launcher</string>
+    <string name="diagnostics_title">Developer diagnostics</string>
+    <string name="command_hint">Enter a supported command</string>
+    <string name="run_command">Run</string>
+    <string name="command_help">Supported commands: help, vehicle.status, apps.list, demo.assets, theme.dark, theme.light, theme.system</string>
+    <string name="vehicle_not_connected">No vehicle data provider is configured.</string>
+    <string name="no_apps_found">No launchable apps found.</string>
+    <string name="system_call_failed">System query failed: %1$s</string>
+    <string name="demo_assets_result">Local icon asset check passed: %1$d assets.</string>
+    <string name="unknown_command">Unknown command. Enter help to see supported commands.</string>
+    <string name="theme_saved">Theme saved: %1$s. Reopen the launcher to apply it.</string>
+    <string name="theme_settings_title">Launcher theme</string>
+    <string name="theme_settings_description">Choose the color theme used by the launcher.</string>
+    <string name="theme_system">Follow system</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_reopen_hint">Reopen the launcher to apply the selected theme.</string>
+</resources>
